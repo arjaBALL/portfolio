@@ -1,3 +1,5 @@
+/** @format */
+
 import ProjectCard from "./ProjectCard";
 
 const projects = [
@@ -27,11 +29,13 @@ const projects = [
 
 const Projects = () => {
   return (
-    <section id="projects" className="py-16 dark:bg-gray-950">
+    <section id="projects" className="py-16 dark:bg-gray-950 scroll-mt-16">
       <div className="mx-auto max-w-7xl px-5 sm:px-6">
         <div className="border-b border-amber-500 pb-3">
-          <p className="font-inter text-xs font-medium uppercase tracking-wider text-amber-500 drop-shadow-[0_0_6px_rgba(245,158,11,0.5)]">
-            Feature Work
+          <p className="font-inter text-xs font-medium uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
+            <span>&lt;</span>{" "}
+            <span className="text-amber-500">FEATURE WORK</span>{" "}
+            <span>/&gt;</span>
           </p>
 
           <h2 className="mt-3 mb-6 font-outfit text-4xl font-bold tracking-tight text-gray-900 dark:text-gray-100 sm:text-5xl">

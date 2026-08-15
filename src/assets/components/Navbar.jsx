@@ -1,8 +1,12 @@
+/** @format */
+
 import { useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 import Icon from "./Icons";
 
 const links = [
+  { href: "#home", label: "Home" },
+  { href: "#about", label: "About" },
   { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
   { href: "#contact", label: "Contact" },
