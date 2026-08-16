@@ -1,3 +1,5 @@
+/** @format */
+
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 import {
@@ -18,6 +20,7 @@ import {
   faJs,
   faPhp,
   faLaravel,
+  faFacebook,
 } from "@fortawesome/free-brands-svg-icons";
 
 const icons = {
@@ -30,6 +33,7 @@ const icons = {
 
   github: faGithub,
   linkedin: faLinkedin,
+  facebook: faFacebook,
 
   react: faReact,
   html: faHtml5,

@@ -6,7 +6,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative flex min-h-[calc(100vh-4rem)] items-center overflow-hidden px-5 py-12 sm:px-6 sm:py-20 scroll-mt-16 ">
+      className="relative flex items-center overflow-hidden px-5 py-10 sm:min-h-[calc(100vh-4rem)] sm:px-6 sm:py-20 scroll-mt-16">
       {/* ambient accent — subtle, off to the side, not centered/generic */}
       <div
         aria-hidden="true"
@@ -15,13 +15,17 @@ const Hero = () => {
 
       <div className="mx-auto w-full max-w-7xl sm:px-6">
         <div className="max-w-3xl">
-          <span className="inline-flex items-center gap-2 rounded-full border border-white/40 bg-white/30 px-3 py-1.5 font-mono text-xs font-medium text-gray-800 shadow-[0_8px_32px_rgba(0,0,0,0.06)] backdrop-blur-xl dark:border-white/10 dark:bg-white/5 dark:text-gray-200 sm:px-4 sm:py-2 sm:text-sm">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-500 opacity-60 motion-reduce:animate-none" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500" />
+          <span className="inline-flex flex-col items-start gap-1.5 rounded-full border border-white/40 bg-white/30 px-3 py-1.5 font-mono text-xs font-medium text-gray-800 shadow-[0_8px_32px_rgba(0,0,0,0.06)] backdrop-blur-xl dark:border-white/10 dark:bg-white/5 dark:text-gray-200 sm:flex-row sm:items-center sm:gap-2 sm:px-4 sm:py-2 sm:text-sm">
+            <span className="inline-flex items-center gap-2">
+              <span className="relative flex h-2 w-2">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-500 opacity-60 motion-reduce:animate-none" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500" />
+              </span>
+              status: available
             </span>
-            status: available
-            <span className="text-gray-500 dark:text-gray-600">·</span>
+            <span className="hidden text-gray-500 dark:text-gray-600 sm:inline">
+              ·
+            </span>
             <span className="font-normal text-gray-600 dark:text-gray-400">
               open to roles & freelance
             </span>

@@ -67,7 +67,7 @@ const About = () => {
               <span className="text-amber-500">TECH STACK</span>{" "}
               <span>/&gt;</span>
             </p>
-            <div className="grid grid-cols-3 sm:grid-cols-1 mt-2 gap-2">
+            <div className="grid grid-cols-1 md:grid-cols-1 mt-2 gap-2">
               <div className="rounded-md border border-zinc-200 border-l-4 border-l-amber-500 bg-white p-4 dark:border-zinc-800 dark:border-l-amber-500 dark:bg-zinc-900">
                 <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
                   <div className="w-40 shrink-0">

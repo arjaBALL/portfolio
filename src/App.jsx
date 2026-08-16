@@ -4,6 +4,7 @@ import Navbar from "./assets/components/Navbar";
 import Hero from "./assets/components/Hero";
 import Projects from "./assets/components/Projects";
 import About from "./assets/components/About";
+import Contacts from "./assets/components/Contacts";
 
 function App() {
   return (
@@ -31,6 +32,7 @@ function App() {
         <Hero />
         <About />
         <Projects />
+        <Contacts />
       </main>
     </div>
   );
