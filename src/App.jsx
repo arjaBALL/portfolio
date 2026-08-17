@@ -5,6 +5,7 @@ import Hero from "./assets/components/Hero";
 import Projects from "./assets/components/Projects";
 import About from "./assets/components/About";
 import Contacts from "./assets/components/Contacts";
+import Experience from "./assets/components/Experience";
 
 function App() {
   return (
@@ -31,6 +32,7 @@ function App() {
       <main>
         <Hero />
         <About />
+        <Experience />
         <Projects />
         <Contacts />
       </main>
