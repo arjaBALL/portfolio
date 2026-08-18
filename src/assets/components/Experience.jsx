@@ -35,7 +35,7 @@ const experiences = [
         work_module: "Data analytics module",
         work_details:
           "Built a new analytics page from the ground up — backend data processing and the UI on top of it — giving the system a reporting view it didn't previously have.",
-        work_status: "Resolved",
+        work_status: "Updated",
         technologies: [
           { name: "Backedn API" },
           { name: "Data Aggregation" },
@@ -59,7 +59,7 @@ const experiences = [
         work_module: "Core Platform Update",
         work_details:
           "Worked across the full existing system — refreshed the UI, reworked backend logic, and redesigned how data flows through the system along with the underlying calculation algorithm.",
-        work_status: "Resolved",
+        work_status: "Updated",
         technologies: [
           { name: "UI Rework" },
           { name: "Backend Logic" },
@@ -83,7 +83,7 @@ const experiences = [
         work_module: "System Rebuild & Modernization",
         work_details:
           "Rebuilt ITAMS, an attendance and time-tracking system, migrating it from plain PHP to CodeIgniter 3 and reconstructing its entire feature set on a proper framework instead of a direct lift-and-shift.",
-        work_status: "Resolved",
+        work_status: "Updated",
         technologies: [
           { name: "CodeIgniter 3" },
           { name: "RBAC" },
